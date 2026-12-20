@@ -1,0 +1,6 @@
+[package]
+name = "filesystem-engine"
+version = "0.1.0"
+edition = "2021"
+description = "RecoveryRust - analyse des tables de partitions et systèmes de fichiers"
+license = "GPL-2.0-or-later"

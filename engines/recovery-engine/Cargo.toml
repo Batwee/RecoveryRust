@@ -1,0 +1,11 @@
+[package]
+name = "recovery-engine"
+version = "0.1.0"
+edition = "2021"
+description = "RecoveryRust - moteur de récupération par signatures (file carving) 100 % Rust"
+license = "GPL-2.0-or-later"
+
+[dependencies]
+thiserror = "1"
+disk-engine = { path = "../disk-engine" }
+crc32fast = "1.5.6"

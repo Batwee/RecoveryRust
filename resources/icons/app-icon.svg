@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="RecoveryRust">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#172035"/>
+      <stop offset="1" stop-color="#0a111e"/>
+    </linearGradient>
+    <radialGradient id="disk" cx="0.5" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#f2f5f9"/>
+      <stop offset="0.6" stop-color="#cfd7e1"/>
+      <stop offset="1" stop-color="#9aa6b4"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Fond bleu nuit arrondi -->
+  <rect width="256" height="256" rx="52" fill="url(#bg)" stroke="#243454" stroke-width="2"/>
+
+  <!-- Disque argenté et anneaux concentriques -->
+  <circle cx="128" cy="128" r="78" fill="url(#disk)"/>
+  <circle cx="128" cy="128" r="66" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="128" cy="128" r="54" fill="none" stroke="#0e1726" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <!-- Moyeu sombre et trou central -->
+  <circle cx="128" cy="128" r="38" fill="#1a253b"/>
+  <circle cx="128" cy="128" r="20" fill="#0d1526"/>
+
+  <!-- Anneau bleu interrompu (trou en haut à droite) -->
+  <path d="M 225.0 114.3 A 98 98 0 1 1 175.9 42.5" fill="none" stroke="#229eff" stroke-width="16" stroke-linecap="butt"/>
+
+  <!-- Pointe de flèche circulaire -->
+  <polygon points="188.4,20.2 209.4,61.3 163.4,64.8" fill="#38c6ff"/>
+</svg>

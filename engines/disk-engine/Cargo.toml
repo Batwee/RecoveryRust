@@ -1,0 +1,10 @@
+[package]
+name = "disk-engine"
+version = "0.1.0"
+edition = "2021"
+description = "RecoveryRust - accès en lecture seule aux disques, périphériques et images disque"
+license = "GPL-2.0-or-later"
+
+[dependencies]
+thiserror = "1"
+sysinfo = "0.30.13"

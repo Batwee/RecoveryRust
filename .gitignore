@@ -1,0 +1,46 @@
+# --- Cargo / Rust -----------------------------------------------------------
+# Artefacts de compilation : les dépendances sont retéléchargées via
+# Cargo.toml / Cargo.lock. On ne versionne jamais target/.
+/target/
+**/target/
+
+# --- Journaux et sorties locales -------------------------------------------
+*.log
+*.pdb
+*.dSYM/
+
+# --- Fichiers sensibles / secrets ------------------------------------------
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*.keystore
+credentials*
+secrets*
+*.token
+
+# --- Images disque / dumps locaux (non versionnables) -----------------------
+*.dd
+*.img
+*.raw
+*.dmp
+*.dump
+*.vhd
+*.vhdx
+
+# --- Notes personnelles -----------------------------------------------------
+NOTES*
+TODO*
+*.personal.*
+*.privé.*
+
+# --- Éditeurs / systèmes ----------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
