@@ -30,6 +30,9 @@ pub const GITHUB_URL: &str = "https://github.com/Batwee/RecoveryRust";
 /// Adresse de la page de don (vide tant qu'elle n'est pas prête).
 pub const DONATE_URL: &str = "";
 
+/// CV / portfolio en ligne de l'auteur (affiché dans « À propos » en français).
+pub const CV_URL: &str = "https://batwee.github.io/baptiste-garay/";
+
 /// Nombre d'étapes du parcours guidé de récupération.
 pub const STEP_COUNT: usize = 4;
 

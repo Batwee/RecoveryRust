@@ -307,6 +307,8 @@ pub struct Strings {
     // À propos.
     pub about_text: &'static str,
     pub about_credit: &'static str,
+    /// Lien « CV » de l'auteur : renseigné pour le français, vide ailleurs.
+    pub about_cv: &'static str,
     pub about_author: &'static str,
     pub about_language: &'static str,
     pub about_ui: &'static str,
@@ -511,10 +513,15 @@ static FR: Strings = Strings {
                  Word, Excel) et vidéos (MP4, AVI) — en analysant votre disque octet par octet. Le \
                  support d'origine n'est jamais modifié, les fichiers récupérés sont rangés par \
                  type de fichier et les doublons sont écartés.",
-    about_credit: "RecoveryRust — développé par Baptiste Garay, Montpellierain (enseignant en \
-                   informatique, développeur, maintenance informatique). Pensé pour être simple, \
-                   rapide et utilisable par tous, dans le prolongement de PhotoRec. Merci à son \
-                   créateur pour son travail de référence et pour l'inspiration.",
+    about_credit: "RecoveryRust — développé par Baptiste Garay, développeur et enseignant en \
+                   informatique à Montpellier. Ancien développeur (Python, Angular, PHP, \
+                   full-stack web), je pratique aujourd'hui le vibecoding en gardant une vraie \
+                   maîtrise de la structure des langages, ce qui me permet de coder efficacement. \
+                   Formateur de développeurs et professeur d'informatique auprès de lycéens, j'ai \
+                   voulu faire de RecoveryRust un outil simple, rapide et accessible à tous, dans \
+                   le prolongement de PhotoRec — merci à son créateur pour son travail de référence \
+                   et pour l'inspiration.",
+    about_cv: "Mon CV en ligne : https://batwee.github.io/baptiste-garay/",
     about_author: "Auteur :",
     about_language: "Langage :",
     about_ui: "Interface :",
@@ -667,6 +674,7 @@ static EN: Strings = Strings {
                    teacher, developer, IT maintenance). Designed to be simple, fast and usable by \
                    everyone, as a continuation of PhotoRec. Thanks to its creator for his \
                    reference work and for the inspiration.",
+    about_cv: "",
     about_author: "Author:",
     about_language: "Language:",
     about_ui: "Interface:",
@@ -820,6 +828,7 @@ static ES: Strings = Strings {
                    informática, desarrollador, mantenimiento informático). Pensado para ser \
                    simple, rápido y usable por todos, en la continuación de PhotoRec. Gracias a \
                    su creador por su trabajo de referencia y por la inspiración.",
+    about_cv: "",
     about_author: "Autor:",
     about_language: "Lenguaje:",
     about_ui: "Interfaz:",
@@ -977,6 +986,7 @@ static DE: Strings = Strings {
                    Entwickler, IT-Wartung). Gedacht als einfach, schnell und für alle nutzbar, in \
                    der Nachfolge von PhotoRec. Dank an seinen Schöpfer für seine Referenzarbeit \
                    und die Inspiration.",
+    about_cv: "",
     about_author: "Autor:",
     about_language: "Sprache:",
     about_ui: "Oberfläche:",
@@ -1131,6 +1141,7 @@ static PT: Strings = Strings {
                    informática, programador, manutenção informática). Pensado para ser simples, \
                    rápido e utilizável por todos, na continuidade do PhotoRec. Obrigado ao seu \
                    criador pelo seu trabalho de referência e pela inspiração.",
+    about_cv: "",
     about_author: "Autor:",
     about_language: "Linguagem:",
     about_ui: "Interface:",
@@ -1284,6 +1295,7 @@ static IT: Strings = Strings {
                    informatica, sviluppatore, manutenzione informatica). Pensato per essere \
                    semplice, rapido e utilizzabile da tutti, nel solco di PhotoRec. Grazie al suo \
                    creatore per il suo lavoro di riferimento e per l'ispirazione.",
+    about_cv: "",
     about_author: "Autore:",
     about_language: "Linguaggio:",
     about_ui: "Interfaccia:",
@@ -1438,6 +1450,7 @@ static NL: Strings = Strings {
                    informatica, ontwikkelaar, IT-onderhoud). Bedoeld om eenvoudig, snel en voor \
                    iedereen bruikbaar te zijn, in het verlengde van PhotoRec. Dank aan de maker \
                    voor zijn referentiewerk en de inspiratie.",
+    about_cv: "",
     about_author: "Auteur:",
     about_language: "Taal:",
     about_ui: "Interface:",
@@ -1593,6 +1606,7 @@ static PL: Strings = Strings {
                    informatyki, programista, serwis informatyczny). Pomyślany jako prosty, szybki i \
                    dostępny dla wszystkich, w nawiązaniu do PhotoRec. Podziękowania dla jego \
                    twórcy za pracę wzorcową i inspirację.",
+    about_cv: "",
     about_author: "Autor:",
     about_language: "Język:",
     about_ui: "Interfejs:",
@@ -1743,6 +1757,7 @@ static SV: Strings = Strings {
                    datavetenskap, utvecklare, IT-underhåll). Tänkt att vara enkel, snabb och \
                    användbar för alla, i förlängningen av PhotoRec. Tack till dess skapare för hans \
                    referensarbete och inspirationen.",
+    about_cv: "",
     about_author: "Författare:",
     about_language: "Språk:",
     about_ui: "Gränssnitt:",
@@ -1893,6 +1908,7 @@ static CS: Strings = Strings {
     about_credit: "RecoveryRust — vyvinul Baptiste Garay z Montpellieru (učitel informatiky, \
                    vývojář, IT údržba). Zamýšlen jako jednoduchý, rychlý a použitelný pro všechny, \
                    v návaznosti na PhotoRec. Díky jeho tvůrci za referenční práci a inspiraci.",
+    about_cv: "",
     about_author: "Autor:",
     about_language: "Jazyk:",
     about_ui: "Rozhraní:",

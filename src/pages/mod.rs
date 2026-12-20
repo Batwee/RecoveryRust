@@ -8,7 +8,7 @@ use crate::components::{self, card, human_size, open_in_file_manager, stat, step
 use crate::i18n::{self, Lang, Strings};
 use crate::interface::{
     config::AppConfig, RecoveryRustApp, ScanState, Tab, APP_TITLE, APP_VERSION, AUTHOR_NAME,
-    DONATE_URL, GITHUB_URL, STEP_COUNT,
+    CV_URL, DONATE_URL, GITHUB_URL, STEP_COUNT,
 };
 use crate::theme;
 
@@ -760,6 +760,16 @@ pub fn about_page(app: &mut RecoveryRustApp, ui: &mut egui::Ui) {
 
         ui.add_space(12.0);
         ui.label(RichText::new(strings.about_credit).size(13.0).color(theme::TEXT_WEAK));
+
+        // Lien cliquable vers le CV de l'auteur : renseigné uniquement dans la
+        // version française (voir `about_cv` dans l'i18n).
+        if !strings.about_cv.is_empty() {
+            ui.add_space(6.0);
+            ui.hyperlink_to(
+                RichText::new(strings.about_cv).size(13.0).color(theme::ACCENT),
+                CV_URL,
+            );
+        }
 
         ui.add_space(16.0);
         stat(ui, strings.about_author, AUTHOR_NAME);
